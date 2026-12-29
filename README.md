@@ -1,18 +1,18 @@
-# Привет, я Иван 👋
+# Hi, I'm Ivan 👋
 
-Делаю веб-приложения на JavaScript — от интерфейса до REST API и базы данных.
+**My focus is AI, Machine Learning and Data Science.**
 
-## Стек
+I also build web applications, from the interface to the REST API and database.
 
-**Фронтенд:** JavaScript, React, Next.js, Zustand, HTML, CSS  
-**Бэкенд:** Node.js, Express, MongoDB, JWT  
-**Инструменты:** Git, GitHub
+## Web projects
 
-## Проекты
-
-| Проект | Что это | Ссылки |
+| Project | What it is | Links |
 |---|---|---|
-| **Транслитератор** | Кириллица ⇄ латиница по ГОСТ, ICAO, ISO 9 и другим стандартам | [демо](https://merkiq.github.io/Transliterator-Cite/) · [код](https://github.com/merkiq/Transliterator-Cite) |
-| **Pindie** | Каталог инди-игр с авторизацией и голосованием (Next.js) | [код](https://github.com/merkiq/Pindie) |
-| **Pindie Server** | REST API и админ-панель для Pindie (Express, MongoDB) | [код](https://github.com/merkiq/Pindie-Server) |
-| **Heroes Dance Battle** | Браузерная мини-игра на чистом JavaScript | [играть](https://merkiq.github.io/Heroes-Dance-Battle/) · [код](https://github.com/merkiq/Heroes-Dance-Battle) |
+| **Transliterator** | Cyrillic ⇄ Latin transliteration following GOST, ICAO, ISO 9 and other standards | [demo](https://merkiq.github.io/Transliterator-Cite/) · [code](https://github.com/merkiq/Transliterator-Cite) |
+| **Pindie** | Indie game catalogue with sign-in and voting (Next.js) | [code](https://github.com/merkiq/Pindie) |
+| **Pindie Server** | REST API and admin panel for Pindie (Express, MongoDB) | [code](https://github.com/merkiq/Pindie-Server) |
+| **Heroes Dance Battle** | Browser mini-game in vanilla JavaScript | [play](https://merkiq.github.io/Heroes-Dance-Battle/) · [code](https://github.com/merkiq/Heroes-Dance-Battle) |
+
+## Web stack
+
+JavaScript, React, Next.js, Node.js, Express, MongoDB, HTML, CSS
