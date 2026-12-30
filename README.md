@@ -3,6 +3,9 @@
 **My focus is AI, Machine Learning and Data Science.**
 
 I also build web applications, from the interface to the REST API and database.
+## AI projects
+
+**[hive](https://github.com/merkiq/hive)**: a team of AI agents that build a hackathon project and review each other's work (Python)
 
 ## Web projects
 
